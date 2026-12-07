@@ -3,23 +3,13 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>CLICK</title>
+    <meta name="theme-color" content="#000000" />
+    <title>SPACE</title>
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <main class="page-shell">
-      <section class="circle-grid" aria-label="Audio controls">
-        <button class="circle" type="button" aria-label="Play NTS stream" data-circle="1"></button>
-        <button class="circle" type="button" aria-label="Play NTS stream" data-circle="2"></button>
-        <button class="circle" type="button" aria-label="Play NTS stream" data-circle="3"></button>
-        <button class="circle" type="button" aria-label="Play NTS stream" data-circle="4"></button>
-        <button class="circle" type="button" aria-label="Play NTS stream" data-circle="5"></button>
-        <button class="circle" type="button" aria-label="Play NTS stream" data-circle="6"></button>
-      </section>
-
-    </main>
-
+    <canvas id="space" aria-label="Space"></canvas>
     <audio id="audio" preload="none"></audio>
-    <script src="script.js"></script>
+    <script type="module" src="script.js"></script>
   </body>
 </html>

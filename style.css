@@ -1,53 +1,5 @@
-:root {
-  --black: #050608;
-  --blue: #101a39;
-  --blue-hover: #19285a;
-  --ultramarine: #304cff;
-  --text: #78809a;
-  --line: #1a1d29;
-}
-
+:root { background: #000; }
 * { box-sizing: border-box; }
-
-html, body { min-height: 100%; }
-
-body {
-  margin: 0;
-  background: var(--black);
-  color: var(--text);
-  font-family: Arial, Helvetica, sans-serif;
-  cursor: default;
-}
-
-.page-shell { min-height: 100vh; display: grid; place-items: center; padding: 1.25rem; }
-
-.circle-grid {
-  width: min(78vw, 62rem);
-  margin: auto;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(5rem, 1fr));
-  gap: clamp(1.25rem, 7vw, 6rem);
-  align-items: center;
-  justify-items: center;
-}
-
-.circle {
-  width: min(18vw, 10.5rem);
-  aspect-ratio: 1;
-  border: 0;
-  border-radius: 50%;
-  padding: 0;
-  background: var(--blue);
-  box-shadow: 0 0 0 1px rgba(55, 72, 130, 0.08), 0 1.5rem 3rem rgba(0, 0, 0, 0.25);
-  cursor: pointer;
-  transition: background 350ms ease, transform 350ms ease, box-shadow 350ms ease;
-}
-
-.circle:hover, .circle:focus-visible { background: var(--blue-hover); transform: scale(1.05); outline: none; }
-.circle.is-active { background: var(--ultramarine); box-shadow: 0 0 2rem rgba(48, 76, 255, 0.26); }
-.circle:focus-visible { box-shadow: 0 0 0 3px var(--black), 0 0 0 5px var(--ultramarine); }
-
-@media (max-width: 600px) {
-  .circle-grid { width: min(88vw, 24rem); grid-template-columns: repeat(2, 1fr); gap: 2.4rem 1.4rem; }
-  .circle { width: min(30vw, 8rem); }
-}
+html, body, #space { width: 100%; height: 100%; margin: 0; overflow: hidden; background: #000; }
+body { touch-action: manipulation; }
+#space { display: block; cursor: default; }
